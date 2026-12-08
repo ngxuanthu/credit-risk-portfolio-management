@@ -44,7 +44,7 @@ The dataset contains 50,000 simulated loans across 10 industry sectors, includin
 - Identification of inconsistencies in baseline stress testing figures.
 - Recalculation of baseline Expected Loss using loan-level data.
 
-![Credit Risk Exposure by Sector](images/credit_risk_by_sector.png)
+![Credit Risk Exposure by Sector](images/exposure_by_sector.png)
 
 ### 2. Credit Risk Stress Testing
 
@@ -58,7 +58,7 @@ Simulation of an adverse credit scenario based on the following assumptions:
 
 The analysis measures the impact of credit deterioration on portfolio Expected Loss and identifies the sectors contributing most to the increase in risk.
 
-![Baseline vs. Stressed Expected Loss](images/stress_testing.png)
+![Baseline vs. Stressed Expected Loss](images/baseline_vs_stressed_el.png)
 
 ![Stress Loss Contribution by Sector](images/stress_loss_by_sector.png)
 
@@ -69,7 +69,7 @@ The analysis measures the impact of credit deterioration on portfolio Expected L
 - Comparison of RWA density across credit ratings.
 - Analysis of credit risk exposure in relation to regulatory capital requirements.
 
-![RWA Density by Credit Rating](images/rwa_density.png)
+![RWA Density by Credit Rating](images/rwa_density_by_rating.png)
 
 ### 4. IFRS 9 – Expected Credit Loss
 
