@@ -44,6 +44,8 @@ The dataset contains 50,000 simulated loans across 10 industry sectors, includin
 - Identification of inconsistencies in baseline stress testing figures.
 - Recalculation of baseline Expected Loss using loan-level data.
 
+![Credit Risk Exposure by Sector](images/credit_risk_by_sector.png)
+
 ### 2. Credit Risk Stress Testing
 
 Simulation of an adverse credit scenario based on the following assumptions:
@@ -56,12 +58,18 @@ Simulation of an adverse credit scenario based on the following assumptions:
 
 The analysis measures the impact of credit deterioration on portfolio Expected Loss and identifies the sectors contributing most to the increase in risk.
 
+![Baseline vs. Stressed Expected Loss](images/stress_testing.png)
+
+![Stress Loss Contribution by Sector](images/stress_loss_by_sector.png)
+
 ### 3. Basel III – Risk-Weighted Assets
 
 - Analysis of portfolio Risk-Weighted Assets.
 - Calculation of RWA density.
 - Comparison of RWA density across credit ratings.
 - Analysis of credit risk exposure in relation to regulatory capital requirements.
+
+![RWA Density by Credit Rating](images/rwa_density.png)
 
 ### 4. IFRS 9 – Expected Credit Loss
 
